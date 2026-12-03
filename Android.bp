@@ -232,6 +232,9 @@ cc_library {
     // libz should be treated like non-stable module.
     // (Hence, should be bundled in APEX).
     target: {
+        linux_glibc: {
+            version_script: "zlib.map",
+        },
         product: {
             no_stubs: true,
         },
