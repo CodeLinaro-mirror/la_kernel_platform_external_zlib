@@ -1,6 +1,6 @@
 # This file is copied from src/zlib.map and annotated with comments for the NDK
 # stub library generation script.
-ZLIB_1.2.0 {
+ZLIB_1.2.0 { # artless
   global:
     compressBound;
     deflateBound;
@@ -21,33 +21,33 @@ ZLIB_1.2.0 {
     _*;
 };
 
-ZLIB_1.2.0.2 {
+ZLIB_1.2.0.2 { # artless
     gzclearerr;
     gzungetc;
     zlibCompileFlags;
 } ZLIB_1.2.0;
 
-ZLIB_1.2.0.8 {
+ZLIB_1.2.0.8 { # artless
     deflatePrime;
 } ZLIB_1.2.0.2;
 
-ZLIB_1.2.2 {
+ZLIB_1.2.2 { # artless
     adler32_combine;
     crc32_combine;
     deflateSetHeader;
     inflateGetHeader;
 } ZLIB_1.2.0.8;
 
-ZLIB_1.2.2.3 {
+ZLIB_1.2.2.3 { # artless
     deflateTune;
     gzdirect;
 } ZLIB_1.2.2;
 
-ZLIB_1.2.2.4 {
+ZLIB_1.2.2.4 { # artless
     inflatePrime;
 } ZLIB_1.2.2.3;
 
-ZLIB_1.2.3.3 {
+ZLIB_1.2.3.3 { # artless
     adler32_combine64;
     crc32_combine64;
     gzopen64;
@@ -56,12 +56,12 @@ ZLIB_1.2.3.3 {
     inflateUndermine;
 } ZLIB_1.2.2.4;
 
-ZLIB_1.2.3.4 {
+ZLIB_1.2.3.4 { # artless
     inflateReset2;
     inflateMark;
 } ZLIB_1.2.3.3;
 
-ZLIB_1.2.3.5 {
+ZLIB_1.2.3.5 { # artless
     gzbuffer;
     gzoffset;
     gzoffset64;
@@ -69,22 +69,22 @@ ZLIB_1.2.3.5 {
     gzclose_w;
 } ZLIB_1.2.3.4;
 
-ZLIB_1.2.5.1 {
+ZLIB_1.2.5.1 { # artless
     deflatePending;
 } ZLIB_1.2.3.5;
 
-ZLIB_1.2.5.2 {
+ZLIB_1.2.5.2 { # artless
     deflateResetKeep;
     gzgetc_;
     inflateResetKeep;
 } ZLIB_1.2.5.1;
 
-ZLIB_1.2.7.1 {
+ZLIB_1.2.7.1 { # artless
     inflateGetDictionary;
     gzvprintf;
 } ZLIB_1.2.5.2;
 
-ZLIB_1.2.9 { # introduced=28
+ZLIB_1.2.9 { # introduced=28 artless
     inflateCodesUsed;
     inflateValidate;
     uncompress2;
@@ -98,7 +98,7 @@ ZLIB_1.2.9 { # introduced=28
 # These were all exposed by the old NDK stub library. Unclear if they still
 # should be, but at least some of them are marked as being exported in zlib.h
 # and the tree doesn't build without them.
-ZLIB_NDK {
+ZLIB_NDK { # artless
     _dist_code;
     _length_code;
     _tr_align;
